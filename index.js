@@ -1,23 +1,25 @@
-let firstCard = 1
+let firstCard = 10
 let secondCard = 11
-let sum = firstCard + secondCard
+let sum = firstCard + secondCard + 4
 let hasBlackJack = false
-// 1. Create a variable called isAlive and assign it to true
-let isAlive = true;
+let isAlive = true
+// 1. Declare a variable called message and assign its value to an empty string
+let message = '';
 
-// 2. Flip its value to false in the appropriate code block 
+// 2. Reassign the message variable to the string we're logging out
 if (sum <= 20) {
-    console.log("Do you want to draw a new card? 🙂")
+    message = "Do you want to draw a new card? 🙂"
 } else if (sum === 21) {
-    console.log("Wohoo! You've got Blackjack! 🥳")
+    message = "Wohoo! You've got Blackjack! 🥳"
     hasBlackJack = true
 } else {
-    console.log("You're out of the game! 😭");
-    isAlive = false;
+    message = "You're out of the game! 😭"
+    isAlive = false
 }
 
-// 3. Log it out to check that you're doing it right
-console.log(isAlive);
+// 3. Log it out!
+console.log(message)
+
 
 
 
