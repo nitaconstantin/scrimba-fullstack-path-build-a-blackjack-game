@@ -1,5 +1,6 @@
 let firstCard = 10
 let secondCard = 4
+let cards = [firstCard, secondCard];
 let sum = firstCard + secondCard
 let hasBlackJack = false
 let isAlive = true
@@ -8,8 +9,13 @@ let messageEl = document.getElementById("message-el")
 let sumEl = document.getElementById("sum-el")
 let cardsEl = document.getElementById("cards-el")
 
-function startGame() {
-    cardsEl.textContent = "Cards: " + firstCard + " " + secondCard
+// Create a new function called startGame() that calls renderGame()
+function startGame(){
+    renderGame()
+}
+
+function renderGame() {
+    cardsEl.textContent = "Cards: " + cards[0] + " " + cards[1]
     sumEl.textContent = "Sum: " + sum
     if (sum <= 20) {
         message = "Do you want to draw a new card?"
@@ -25,12 +31,7 @@ function startGame() {
 
 
 function newCard() {
-    console.log("Drawing a new card from the deck!")
-    // 1. Create a card variable, and hard code its value to a number (2-11)
-    let thirdCard =  7;//Math.floor(Math.random() * 10) + 1
-    // 2. Add the new card to the sum variable
-    sum += thirdCard;
-    
-    // 3. Call startGame()
-    startGame()
+    let card = 7
+    sum += card
+    renderGame()
 }
