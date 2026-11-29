@@ -11,7 +11,15 @@ let cardsEl = document.getElementById("cards-el")
 
 // Make this function return a random number between 1 and 13
 function getRandomCard() {
+    // if 1     -> return 11
+    // if 11-13 -> return 10
     let randomCard = Math.floor(Math.random() * 13) + 1;
+    if(randomCard === 1){
+        randomCard = 11;
+    }else if( randomCard === 11 || randomCard === 12 || randomCard === 13){
+        randomCard = 10
+    }
+    // return Math.floor( Math.random()*13 ) + 1
     return randomCard;
 }
 
