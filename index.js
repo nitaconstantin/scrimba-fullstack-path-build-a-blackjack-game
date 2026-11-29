@@ -1,6 +1,5 @@
-// 2. Use getRandomCard() to set the values of firstCard and secondCard
-let firstCard =  getRandomCard();//10
-let secondCard = getRandomCard(); //4
+let firstCard = getRandomCard()
+let secondCard = getRandomCard()
 let cards = [firstCard, secondCard]
 let sum = firstCard + secondCard
 let hasBlackJack = false
@@ -10,12 +9,10 @@ let messageEl = document.getElementById("message-el")
 let sumEl = document.getElementById("sum-el")
 let cardsEl = document.getElementById("cards-el")
 
-// 1. Create a function, getRandomCard(), that always returns the number 5
-function getRandomCard(){
-    let randomCard = 5;
-    return randomCard;
+// Make this function return a random number between 1 and 13
+function getRandomCard() {
+    return 5
 }
-
 
 function startGame() {
     renderGame()
@@ -42,10 +39,9 @@ function renderGame() {
 
 
 function newCard() {
-    // 3. Use the getRandomCard() to set the value of card
-    let card =  getRandomCard() //6
+    let card = getRandomCard()
     sum += card
     cards.push(card)
-    console.log(cards)
     renderGame()
 }
+
